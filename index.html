@@ -3,46 +3,75 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#090c15">
-  <meta name="description" content="Battery Jam: Color Sort — un puzzle mobil cu baterii neon, celule colorate și un oraș care se aprinde pe măsură ce joci.">
-  <meta property="og:title" content="Battery Jam: Color Sort">
+  <meta name="theme-color" content="#07090f">
+  <meta name="description" content="Battery Jam: Color Sort este un puzzle neon de sortare. Potrivește celulele, încarcă bateriile la 100% și luminează orașul, mutare cu mutare.">
+  <meta property="og:title" content="Battery Jam: Color Sort — SWetivs">
   <meta property="og:description" content="Sortează celulele. Încarcă bateriile. Aprinde orașul.">
   <meta property="og:type" content="website">
-  <title>Battery Jam: Color Sort — site oficial</title>
-  <link rel="stylesheet" href="site.css">
+  <meta property="og:url" content="https://swetivs.github.io/battery-jam-color-sort-site/">
+  <meta property="og:image" content="https://swetivs.github.io/battery-jam-color-sort-site/media/share.jpg">
+  <meta property="og:image:alt" content="Battery Jam: Color Sort">
+  <meta name="twitter:card" content="summary_large_image">
+      <link rel="stylesheet" href="site.css">
+  <title>Battery Jam: Color Sort — puzzle neon | SWetivs</title>
+  <link rel="icon" type="image/webp" href="media/icon.webp">
+  <link rel="canonical" href="https://swetivs.github.io/battery-jam-color-sort-site/">
+  <link rel="alternate" hreflang="ro" href="https://swetivs.github.io/battery-jam-color-sort-site/">
+  <link rel="alternate" hreflang="en" href="https://swetivs.github.io/battery-jam-color-sort-site/en/">
 </head>
 <body>
-  <div class="wrap">
-    <header class="topbar">
-      <a class="brand" href="index.html" aria-label="Battery Jam, pagina principală"><span class="brand-mark" aria-hidden="true"></span><span>BATTERY JAM</span></a>
-      <nav class="nav" aria-label="Navigare principală"><a href="#cum-se-joaca">Cum se joacă</a><a href="privacy.html">Confidențialitate</a><a href="terms.html">Termeni</a><a href="en/index.html" lang="en">English</a></nav>
-    </header>
-    <main>
-      <section class="hero" aria-labelledby="hero-title">
-        <div>
-          <div class="eyebrow">Color Sort · Puzzle</div>
-          <h1 id="hero-title">Sortează celulele.<br><span>Aprinde orașul.</span></h1>
-          <p class="lede">Un puzzle relaxant cu baterii neon. Mută celulele potrivite, încarcă fiecare baterie și luminează treptat un oraș plin de culoare.</p>
-          <div class="actions"><span class="button disabled" aria-disabled="true">În curând pe Google Play</span><a class="button" href="#cum-se-joaca">Vezi cum se joacă</a></div>
-          <p class="pill">Android · Joc de puzzle · Gratuit cu reclame</p>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="index.html" aria-label="Battery Jam — pagina principală"><img class="game-icon" src="media/icon.webp" width="36" height="36" alt=""><span>SWETIVS&nbsp; / &nbsp;BATTERY JAM</span></a>
+      <nav class="nav" aria-label="Navigare principală"><a href="#mecanica">MECANICĂ</a><a href="#joc">MINI-DEMO</a><a href="privacy.html">CONFIDENȚIALITATE</a><a href="en/index.html" lang="en">EN</a></nav>
+      <span class="play-badge" aria-disabled="true" title="Pagina Google Play va fi activată după publicarea jocului"><span class="play-mark" aria-hidden="true">▶</span><span><small>ÎN CURÂND PE</small><strong>Google Play</strong></span></span>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <img class="campaign-image" src="media/battery-jam.webp" width="1024" height="500" fetchpriority="high" alt="Battery Jam: Color Sort">
+        <h1 id="hero-title">Sortează celulele.<br><span>Aprinde orașul.</span></h1>
+        <p class="lede">Mută celulele potrivite, încarcă bateriile la 100% și aprinde câte un reper al orașului. Un joc de logică neon în care fiecare mutare deschide următoarea.</p>
+        <div class="hero-actions"><a class="button primary" href="#joc">Joacă mini-demo</a><a class="button" href="#mecanica">Descoperă jocul</a></div>
+        <p class="microcopy">FĂRĂ CRONOMETRU&nbsp; · &nbsp;PROGRES LOCAL&nbsp; · &nbsp;JOC OFFLINE</p>
+      </div>
+      <section class="demo-panel" id="joc" data-sort-demo aria-labelledby="demo-heading" data-lang="ro">
+        <div class="demo-header"><h2 class="demo-title" id="demo-heading">MINI-DEMO / DOUĂ ÎNCĂRCĂRI</h2><span class="demo-chip">3 BATERII · 2 CULORI</span></div>
+        <div class="demo-board">
+          <div class="demo-batteries" role="group" aria-label="Alege bateria sursă și bateria destinație">
+            <button class="demo-battery" type="button" data-battery="0" aria-pressed="false" aria-label="Bateria 1"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">01</span></button>
+            <button class="demo-battery" type="button" data-battery="1" aria-pressed="false" aria-label="Bateria 2"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">02</span></button>
+            <button class="demo-battery" type="button" data-battery="2" aria-pressed="false" aria-label="Bateria 3"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">03</span></button>
+          </div>
+          <div class="demo-meter"><span>ÎNCĂRCATE</span><strong data-progress>0 / 2</strong><div class="meter-track" aria-hidden="true"><div class="meter-fill" data-meter></div></div></div>
+          <p class="demo-instruction" data-status role="status" aria-live="polite">Atinge bateria 1, apoi bateria 2 pentru a muta celula roz.</p>
+          <div class="demo-controls"><button type="button" data-action="undo">Anulează</button><button type="button" data-action="reset">Repornește demo</button></div>
+          <p class="demo-note">Joacă în browser. Mutările demo-ului rămân aici și nu sunt trimise nicăieri.</p>
         </div>
-        <div class="hero-art" aria-label="Ilustrație cu baterii neon încărcate cu celule colorate" role="img"><div class="battery-row" aria-hidden="true"><div class="battery"><span class="cell"></span><span class="cell"></span><span class="cell dim"></span></div><div class="battery"><span class="cell"></span><span class="cell"></span><span class="cell"></span><span class="cell"></span></div><div class="battery"><span class="cell"></span><span class="cell dim"></span></div></div></div>
       </section>
-      <section class="section" id="cum-se-joaca">
-        <div class="eyebrow">Trei pași simpli</div><h2>Un mic impuls. Un oraș mai luminos.</h2>
-        <p class="section-intro">Gândește câteva mutări înainte și găsește locul potrivit pentru fiecare celulă.</p>
-        <div class="cards">
-          <article class="card"><div class="step">01</div><h3>Alege o baterie</h3><p>Ridică celula din vârf și caută un loc unde se potrivește culoarea ei.</p></article>
-          <article class="card"><div class="step">02</div><h3>Potrivește culorile</h3><p>Mută celulele identice împreună. Bateriile au spațiu pentru patru celule.</p></article>
-          <article class="card"><div class="step">03</div><h3>Încarcă și luminează</h3><p>Umple o baterie cu o singură culoare pentru a o încărca la 100% și a aprinde un nou reper al orașului.</p></article>
-        </div>
-      </section>
-      <section class="section">
-        <div class="callout"><div class="eyebrow">Joacă în ritmul tău</div><h2>Progresul rămâne pe dispozitiv.</h2><p>Jocul include teme vizuale, opțiuni de accesibilitate, anulare și restart gratuit. Reclamele sunt furnizate prin Google Mobile Ads, iar achizițiile sunt gestionate prin Google Play.</p></div>
-      </section>
-      <section class="section"><h2>Despre Battery Jam</h2><p class="section-intro">Battery Jam: Color Sort este un joc de puzzle pentru Android dezvoltat de SWetivs. Pentru ajutor sau întrebări despre date, scrie la <a href="mailto:svvetivs@gmail.com">svvetivs@gmail.com</a>.</p></section>
-    </main>
-    <footer class="footer"><div class="footer-row"><span>© 2026 Battery Jam: Color Sort</span><div class="footer-links"><a href="privacy.html">Politica de confidențialitate</a><a href="terms.html">Termeni de utilizare</a><a href="../app-ads.txt">app-ads.txt</a><a href="en/index.html" lang="en">English</a></div></div></footer>
-  </div>
+    </section>
+    <section class="section" id="mecanica" aria-labelledby="mechanic-title">
+      <div class="section-head"><div><div class="section-index">CUM SE JOACĂ</div><h2 id="mechanic-title">Reguli simple.<br>Mutări cu miză.</h2></div><p class="section-intro">Fiecare baterie are patru locuri. Atinge o baterie pentru a ridica toate celulele de aceeași culoare din vârf. Pune-le într-o baterie goală sau peste aceeași culoare. Păstrează un loc liber pentru următoarea mutare.</p></div>
+      <div class="feature-grid">
+        <article class="feature"><span class="feature-number">CONTROL</span><h3>Răspuns instant</h3><p>Atingeri rapide, transferuri grupate și animații scurte, clare.</p><div class="feature-accent" aria-hidden="true"></div></article>
+        <article class="feature"><span class="feature-number">LOGICĂ</span><h3>Fiecare nivel verificat</h3><p>Generatorul testează o cale de rezolvare înainte ca nivelul să ajungă la tine.</p><div class="feature-accent" aria-hidden="true"></div></article>
+        <article class="feature"><span class="feature-number">OFFLINE</span><h3>Joacă în ritmul tău</h3><p>Poți termina fiecare nivel fără internet. Ai cinci anulări gratuite pe nivel și niciun cronometru.</p><div class="feature-accent" aria-hidden="true"></div></article>
+        <article class="feature"><span class="feature-number">ACCESIBILITATE</span><h3>Culoare plus simbol</h3><p>Alege OLED Dark, Deep Space sau contrast ridicat cu forme distincte în celule.</p><div class="feature-accent" aria-hidden="true"></div></article>
+      </div>
+    </section>
+    <section class="screens" aria-labelledby="screens-title">
+      <h2 id="screens-title">Imagini din joc</h2>
+      <div class="screens-grid">
+        <figure><img src="media/sort.webp" loading="lazy" width="540" height="960" alt="Mută celulele de aceeași culoare"><figcaption>Mută celulele de aceeași culoare</figcaption></figure>
+        <figure><img src="media/charge.webp" loading="lazy" width="540" height="960" alt="Încarcă bateriile și luminează orașul"><figcaption>Încarcă bateriile și luminează orașul</figcaption></figure>
+        <figure><img src="media/logic.webp" loading="lazy" width="540" height="960" alt="Deblochează bateriile"><figcaption>Deblochează bateriile</figcaption></figure>
+        <figure><img src="media/offline.webp" loading="lazy" width="540" height="960" alt="Joacă folosind culori și forme"><figcaption>Joacă folosind culori și forme</figcaption></figure>
+      </div>
+    </section>
+    <aside class="ad-note" aria-labelledby="ad-note-title"><h3 id="ad-note-title">Publicitate</h3><p>SWetivs publică <a href="https://swetivs.github.io/app-ads.txt">lista vânzătorilor de reclame autorizați</a> la rădăcina domeniului său pentru verificarea prin Google AdMob.</p></aside>
+  </main>
+  <footer class="footer"><div class="wrap footer-row"><span>© 2026 SWetivs · Battery Jam: Color Sort</span><nav class="footer-links" aria-label="Linkuri utile"><a href="privacy.html">Politica de confidențialitate</a><a href="terms.html">Termeni</a><a href="mailto:svvetivs@gmail.com">Suport</a><a href="https://swetivs.github.io/app-ads.txt">app-ads.txt</a><a href="en/index.html" lang="en">English</a></nav></div></footer>
+  <script src="demo.js" defer></script>
 </body>
 </html>
