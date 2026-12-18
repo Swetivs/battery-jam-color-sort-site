@@ -60,6 +60,7 @@
       button.setAttribute('aria-label',`${words.battery} ${index+1}: ${description}${full?`, ${words.fullName}`:''}`);
     });
     progress.textContent=`${count} / 2`;meter.style.width=`${count*50}%`;
+    root.querySelector('.demo-download').hidden=count!==2;
     undoButton.disabled=history.length===0;
     undoButton.textContent=words.undo;resetButton.textContent=words.reset;
   }

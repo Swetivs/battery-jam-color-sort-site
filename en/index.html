@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#07090f">
+  <meta name="theme-color" content="#faf8f2">
   <meta name="description" content="Battery Jam: Color Sort is a neon color-sort puzzle. Match cells, charge batteries to 100%, and light the city one move at a time.">
   <meta property="og:title" content="Battery Jam: Color Sort — SWetivs">
   <meta property="og:description" content="Sort the cells. Charge the batteries. Light the city.">
@@ -12,7 +12,7 @@
   <meta property="og:image" content="https://swetivs.github.io/battery-jam-color-sort-site/media/share.jpg">
   <meta property="og:image:alt" content="Battery Jam: Color Sort">
   <meta name="twitter:card" content="summary_large_image">
-      <link rel="stylesheet" href="../site.css">
+      <link rel="stylesheet" href="../landing.css">
   <title>Battery Jam: Color Sort — neon puzzle | SWetivs</title>
   <link rel="icon" type="image/webp" href="../media/icon.webp">
   <link rel="canonical" href="https://swetivs.github.io/battery-jam-color-sort-site/en/">
@@ -20,24 +20,10 @@
   <link rel="alternate" hreflang="en" href="https://swetivs.github.io/battery-jam-color-sort-site/en/">
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <a class="brand" href="index.html" aria-label="Battery Jam home"><img class="game-icon" src="../media/icon.webp" width="36" height="36" alt=""><span>SWETIVS&nbsp; / &nbsp;BATTERY JAM</span></a>
-      <nav class="nav" aria-label="Main navigation"><a href="#mechanics">MECHANICS</a><a href="#game">MINI DEMO</a><a href="privacy.html">PRIVACY</a><a href="../index.html" lang="ro">RO</a></nav>
-      <span class="play-badge" aria-disabled="true" title="The Google Play page will be enabled after release"><span class="play-mark" aria-hidden="true">▶</span><span><small>COMING SOON TO</small><strong>Google Play</strong></span></span>
-    </div>
-  </header>
-  <main class="wrap">
-    <section class="hero" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <img class="campaign-image" src="../media/battery-jam.webp" width="1024" height="500" fetchpriority="high" alt="Battery Jam: Color Sort">
-        <h1 id="hero-title">Sort the cells.<br><span>Light the city.</span></h1>
-        <p class="lede">Move matching cells, charge batteries to 100%, and light a city landmark with every full battery. A neon logic game where each move opens the next.</p>
-        <div class="hero-actions"><a class="button primary" href="#game">Play the mini demo</a><a class="button" href="#mechanics">Explore the game</a></div>
-        <p class="microcopy">NO TIMER&nbsp; · &nbsp;LOCAL PROGRESS&nbsp; · &nbsp;OFFLINE PLAY</p>
-      </div>
-      <section class="demo-panel" id="game" data-sort-demo aria-labelledby="demo-heading" data-lang="en">
-        <div class="demo-header"><h2 class="demo-title" id="demo-heading">MINI DEMO / TWO CHARGES</h2><span class="demo-chip">3 BATTERIES · 2 COLORS</span></div>
+<header class="mast"><a class="brand" href="index.html"><i aria-hidden="true">ϟ</i> Battery Jam</a><nav><a href="#rules">How to play</a><a href="../index.html">RO</a></nav></header>
+<main><section class="stage"><div class="pitch"><p class="byline">A color sort puzzle by SWetivs</p><h1>Battery<br><em>Jam.</em></h1><p class="intro">A pocket puzzle about color, space, and the next move.</p><div class="actions"><a class="install" href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Get it on Google Play <span aria-hidden="true">↗</span></a><a href="#demo">Try the puzzle ↓</a></div><p class="facts">Single player · Offline · No timer</p></div>
+<section class="demo-panel" id="demo" data-sort-demo aria-labelledby="demo-heading" data-lang="en">
+        <div class="demo-header"><h2 id="demo-heading">Play a round</h2></div>
         <div class="demo-board">
           <div class="demo-batteries" role="group" aria-label="Choose a source battery and a destination battery">
             <button class="demo-battery" type="button" data-battery="0" aria-pressed="false" aria-label="Battery 1"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">01</span></button>
@@ -46,32 +32,14 @@
           </div>
           <div class="demo-meter"><span>CHARGED</span><strong data-progress>0 / 2</strong><div class="meter-track" aria-hidden="true"><div class="meter-fill" data-meter></div></div></div>
           <p class="demo-instruction" data-status role="status" aria-live="polite">Choose the battery with pink on top, then move it to the other pink battery.</p>
+          <a class="install demo-download" hidden href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Keep playing on Google Play ↗</a>
           <div class="demo-controls"><button type="button" data-action="undo">Undo</button><button type="button" data-action="reset">Reset demo</button></div>
-          <p class="demo-note">Play in your browser. Demo moves stay here and are never sent anywhere.</p>
+          
         </div>
       </section>
-    </section>
-    <section class="section" id="mechanics" aria-labelledby="mechanic-title">
-      <div class="section-head"><div><div class="section-index">HOW TO PLAY</div><h2 id="mechanic-title">Simple rules.<br>Meaningful moves.</h2></div><p class="section-intro">Each battery has four slots. Tap to lift the run of matching cells at the top. Place them in an empty battery or onto the same color. Leave room for your next move.</p></div>
-      <div class="feature-grid">
-        <article class="feature"><span class="feature-number">CONTROL</span><h3>Instant response</h3><p>Quick taps, grouped transfers, and short, readable animations.</p><div class="feature-accent" aria-hidden="true"></div></article>
-        <article class="feature"><span class="feature-number">LOGIC</span><h3>Every level checked</h3><p>The generator checks for a solution before a level reaches the board.</p><div class="feature-accent" aria-hidden="true"></div></article>
-        <article class="feature"><span class="feature-number">OFFLINE</span><h3>Play at your pace</h3><p>Finish every board offline. You get five free undos per level and all the time you need.</p><div class="feature-accent" aria-hidden="true"></div></article>
-        <article class="feature"><span class="feature-number">ACCESSIBILITY</span><h3>Color plus shape</h3><p>Choose OLED Dark, Deep Space, or high contrast with distinct cell symbols.</p><div class="feature-accent" aria-hidden="true"></div></article>
-      </div>
-    </section>
-    <section class="screens" aria-labelledby="screens-title">
-      <h2 id="screens-title">Inside the game</h2>
-      <div class="screens-grid">
-        <figure><img src="../media/sort.webp" loading="lazy" width="540" height="960" alt="Move matching cells"><figcaption>Move matching cells</figcaption></figure>
-        <figure><img src="../media/charge.webp" loading="lazy" width="540" height="960" alt="Charge the city"><figcaption>Charge the city</figcaption></figure>
-        <figure><img src="../media/logic.webp" loading="lazy" width="540" height="960" alt="Open capacitor locks"><figcaption>Open capacitor locks</figcaption></figure>
-        <figure><img src="../media/offline.webp" loading="lazy" width="540" height="960" alt="Play with color and shape"><figcaption>Play with color and shape</figcaption></figure>
-      </div>
-    </section>
-    <aside class="ad-note" aria-labelledby="ad-note-title"><h3 id="ad-note-title">Advertising</h3><p>Google AdMob can verify the game’s <a href="https://swetivs.github.io/app-ads.txt">authorized ad sellers</a> using the app-ads.txt file at the root of the SWetivs developer site.</p></aside>
-  </main>
-  <footer class="footer"><div class="wrap footer-row"><span>© 2026 SWetivs · Battery Jam: Color Sort</span><nav class="footer-links" aria-label="Useful links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="mailto:svvetivs@gmail.com">Support</a><a href="https://swetivs.github.io/app-ads.txt">app-ads.txt</a><a href="../index.html" lang="ro">Română</a></nav></div></footer>
+</section><section id="rules"><h2>How to play</h2><div class="steps"><article><i aria-hidden="true">↑</i><h3>Pick a stack</h3><p>Tap a battery to lift the matching cells at the top.</p></article><article><i aria-hidden="true">⇄</i><h3>Match the color</h3><p>Move the cells onto the same color or into an empty battery.</p></article><article><i aria-hidden="true">ϟ</i><h3>Charge it up</h3><p>Stack four cells of one color to lock in a full charge.</p></article></div></section></main><footer class="footer"><div class="wrap footer-row"><span>© 2026 SWetivs · Battery Jam: Color Sort</span><nav class="footer-links" aria-label="Useful links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="mailto:svvetivs@gmail.com">Support</a><a href="https://swetivs.github.io/app-ads.txt">app-ads.txt</a><a href="../index.html" lang="ro">Română</a></nav></div></footer>
   <script src="../demo.js" defer></script>
 </body>
 </html>
+
+
