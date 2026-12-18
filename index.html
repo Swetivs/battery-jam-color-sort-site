@@ -23,16 +23,12 @@
 <header class="mast"><a class="brand" href="index.html"><i aria-hidden="true">ϟ</i> Battery Jam</a><nav><a href="#rules">Cum se joacă</a><a href="en/index.html">EN</a></nav></header>
 <main><section class="stage"><div class="pitch"><p class="byline">Un puzzle de culori de la SWetivs</p><h1>Battery<br><em>Jam.</em></h1><p class="intro">Un puzzle de buzunar despre culori, spațiu și următoarea mutare.</p><div class="actions"><a class="install" href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Instalează din Google Play <span aria-hidden="true">↗</span></a><a href="#demo">Încearcă jocul ↓</a></div><p class="facts">Un jucător · Offline · Fără cronometru</p></div>
 <section class="demo-panel" id="demo" data-sort-demo aria-labelledby="demo-heading" data-lang="ro">
-        <div class="demo-header"><h2 id="demo-heading">Joacă o rundă</h2></div>
-        <div class="demo-board">
-          <div class="demo-batteries" role="group" aria-label="Alege bateria sursă și bateria destinație">
-            <button class="demo-battery" type="button" data-battery="0" aria-pressed="false" aria-label="Bateria 1"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">01</span></button>
-            <button class="demo-battery" type="button" data-battery="1" aria-pressed="false" aria-label="Bateria 2"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">02</span></button>
-            <button class="demo-battery" type="button" data-battery="2" aria-pressed="false" aria-label="Bateria 3"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">03</span></button>
-          </div>
-          <div class="demo-meter"><span>ÎNCĂRCATE</span><strong data-progress>0 / 2</strong><div class="meter-track" aria-hidden="true"><div class="meter-fill" data-meter></div></div></div>
-          <p class="demo-instruction" data-status role="status" aria-live="polite">Atinge bateria 1, apoi bateria 2 pentru a muta celula roz.</p>
-          <a class="install demo-download" hidden href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Continuă pe Google Play ↗</a>
+        <div class="demo-header"><h2 id="demo-heading">Joacă patru niveluri</h2></div>
+        <div class='demo-board'><div class='demo-hud'><span>Nivel <b data-level>1 / 4</b></span><span data-moves></span></div>
+          <div class="demo-batteries" role="group" aria-label="Alege bateria sursă și bateria destinație"><template data-tube><button class="demo-battery" type="button" data-battery="0" aria-pressed="false" aria-label="Bateria 1"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">01</span></button></template></div>
+          <div class="demo-meter"><span>ÎNCĂRCATE</span><strong data-progress>0 / 3</strong><div class="meter-track" aria-hidden="true"><div class="meter-fill" data-meter></div></div></div>
+          <p class="demo-instruction" data-status role="status" aria-live="polite">Atinge o baterie, apoi un loc liber.</p>
+          <button class='advance' type='button' data-next hidden>Nivelul următor →</button><a class="install demo-download" hidden href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Continuă pe Google Play ↗</a>
           <div class="demo-controls"><button type="button" data-action="undo">Anulează</button><button type="button" data-action="reset">Repornește demo</button></div>
           
         </div>
@@ -41,5 +37,3 @@
   <script src="demo.js" defer></script>
 </body>
 </html>
-
-

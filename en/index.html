@@ -23,16 +23,12 @@
 <header class="mast"><a class="brand" href="index.html"><i aria-hidden="true">ϟ</i> Battery Jam</a><nav><a href="#rules">How to play</a><a href="../index.html">RO</a></nav></header>
 <main><section class="stage"><div class="pitch"><p class="byline">A color sort puzzle by SWetivs</p><h1>Battery<br><em>Jam.</em></h1><p class="intro">A pocket puzzle about color, space, and the next move.</p><div class="actions"><a class="install" href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Get it on Google Play <span aria-hidden="true">↗</span></a><a href="#demo">Try the puzzle ↓</a></div><p class="facts">Single player · Offline · No timer</p></div>
 <section class="demo-panel" id="demo" data-sort-demo aria-labelledby="demo-heading" data-lang="en">
-        <div class="demo-header"><h2 id="demo-heading">Play a round</h2></div>
-        <div class="demo-board">
-          <div class="demo-batteries" role="group" aria-label="Choose a source battery and a destination battery">
-            <button class="demo-battery" type="button" data-battery="0" aria-pressed="false" aria-label="Battery 1"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">01</span></button>
-            <button class="demo-battery" type="button" data-battery="1" aria-pressed="false" aria-label="Battery 2"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">02</span></button>
-            <button class="demo-battery" type="button" data-battery="2" aria-pressed="false" aria-label="Battery 3"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">03</span></button>
-          </div>
-          <div class="demo-meter"><span>CHARGED</span><strong data-progress>0 / 2</strong><div class="meter-track" aria-hidden="true"><div class="meter-fill" data-meter></div></div></div>
-          <p class="demo-instruction" data-status role="status" aria-live="polite">Choose the battery with pink on top, then move it to the other pink battery.</p>
-          <a class="install demo-download" hidden href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Keep playing on Google Play ↗</a>
+        <div class="demo-header"><h2 id="demo-heading">Play four levels</h2></div>
+        <div class='demo-board'><div class='demo-hud'><span>Level <b data-level>1 / 4</b></span><span data-moves></span></div>
+          <div class="demo-batteries" role="group" aria-label="Choose a source battery and a destination battery"><template data-tube><button class="demo-battery" type="button" data-battery="0" aria-pressed="false" aria-label="Battery 1"><span class="battery-cap" aria-hidden="true"></span><span class="battery-glass" data-cells aria-hidden="true"></span><span class="battery-label">01</span></button></template></div>
+          <div class="demo-meter"><span>CHARGED</span><strong data-progress>0 / 3</strong><div class="meter-track" aria-hidden="true"><div class="meter-fill" data-meter></div></div></div>
+          <p class="demo-instruction" data-status role="status" aria-live="polite">Tap a battery, then an empty space.</p>
+          <button class='advance' type='button' data-next hidden>Next level →</button><a class="install demo-download" hidden href="https://play.google.com/store/apps/details?id=com.batteryjam.colorsort">Keep playing on Google Play ↗</a>
           <div class="demo-controls"><button type="button" data-action="undo">Undo</button><button type="button" data-action="reset">Reset demo</button></div>
           
         </div>
@@ -41,5 +37,3 @@
   <script src="../demo.js" defer></script>
 </body>
 </html>
-
-

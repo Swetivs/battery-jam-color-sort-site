@@ -74,3 +74,14 @@ h1 em { font-family: Georgia,serif; font-weight: normal; color: var(--purple) }
   .is-charged .battery-glass { animation: charge .42s ease-out }
   @keyframes charge { 45% { background-color: #e4ffb7; box-shadow: 0 0 0 7px #c5ee73 } }
 }
+.demo-hud { display:flex; justify-content:space-between; margin:1rem 0 0; font:600 .85rem/1.5 ui-monospace,monospace }
+.demo-batteries { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:.8rem .35rem; padding:1.6rem 0 1rem }
+.demo-batteries .battery-glass { width:min(100%,3.7rem); aspect-ratio:1/2.2 }
+.demo-batteries .battery-cap { max-width:1.45rem }
+.amber { background:#ffc65c }
+.violet { background:#b495ff }
+.green { background:#a4e568 }
+.amber::after { content:'◆' }
+.violet::after { content:'+' }
+.green::after { content:'△' }
+.advance { border:0; border-radius:2rem; background:var(--purple); color:white; padding:.7rem 1rem; margin:0 .4rem .8rem 0 }
